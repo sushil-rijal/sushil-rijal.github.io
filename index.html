@@ -15,6 +15,9 @@
     .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}.card{border:1px solid var(--line);padding:28px;background:rgba(255,253,247,.35)}.link{display:inline-block;margin-top:8px;font-weight:700}.publication-list{display:grid;gap:32px;max-width:900px}.pub{padding-bottom:28px;border-bottom:1px solid var(--line)}.pub:last-child{border-bottom:0;padding-bottom:0}.methods{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 44px}.methods h3,.background-item h3{font-size:16px;text-transform:uppercase;letter-spacing:.08em}.methods p,.background-item p{color:var(--muted)}
     .background-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:34px 48px}.background-item{border-top:1px solid var(--line);padding-top:18px}.background-item h3{margin-bottom:10px}.background-item p{margin:0}.honor{display:block;margin-bottom:7px}.footer-links{display:flex;gap:18px;flex-wrap:wrap;margin-top:10px}footer{background:var(--forest);color:var(--paper);padding:32px 0;margin-top:36px;font-size:14px}
     @media(max-width:800px){.hero{grid-template-columns:1fr}.portrait{max-width:330px}.navlinks{justify-content:flex-start}.interests,.grid,.methods,.background-grid{grid-template-columns:1fr}.hero{padding-top:54px;gap:36px}}
+    .label{font-size:14px}.background-item p+p{margin-top:12px}.actions a,.link{text-decoration:underline;text-underline-offset:5px}.meta{color:#526457}.pub h3{font-size:clamp(1.35rem,3vw,1.85rem)}.hero{padding-top:54px}section{scroll-margin-top:12px}
+    @media(max-width:800px){.navlinks,.actions{gap:12px 18px}.hero{padding-top:32px;gap:22px}.portrait{max-width:230px}.card{padding:20px}header{padding-bottom:36px}main{padding-top:20px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
   </style>
 </head>
 <body>
@@ -28,9 +31,8 @@
         <h1>Sushil Rijal</h1>
         <div class="identity">Economics · Data · Policy · Infrastructure</div>
         <div class="email"><a href="mailto:sushilrijal11@gmail.com">sushilrijal11@gmail.com</a></div>
-        <p class="lede">I am an M.S. candidate in Economic Data Analytics at The University of Texas at Arlington. My interests span economics, quantitative methods, public policy, and infrastructure, shaped by a background in economics, civil engineering, teaching, and research.</p>
-        <p class="more">For more, visit <a href="https://sushilrijal.com">sushilrijal.com</a></p>
-        <div class="actions"><a href="cv.html">CV</a><a href="https://github.com/sushil-rijal">GitHub</a></div>
+        <p class="lede">I study how currency shocks and financial access affect households and economies in South Asia. I’m an M.S. candidate in Economic Data Analytics (Econometrics) at The University of Texas at Arlington.</p>
+        <div class="actions"><a href="cv.html">View CV</a><a href="assets/Rijal_Sushil_CV.pdf">CV (PDF)</a><a href="https://github.com/sushil-rijal">GitHub</a><a href="https://sushil-rijal.me-sushilrijal.chatgpt.site">Writing &amp; resources</a></div>
       </div>
       <img class="portrait" src="assets/sushil.jpg?v=20260816" alt="Sushil Rijal" loading="eager" fetchpriority="high">
     </div>
@@ -39,46 +41,60 @@
 
 <main class="wrap">
   <section id="interests">
-    <div class="label">Research interests</div>
-    <p class="intro">My interests center on <strong>economics and data-informed policy</strong>, with a broader interest in how institutions, infrastructure, and quantitative evidence shape economic outcomes. My main areas of interest include:</p>
-    <ul class="interests">
-      <li>Development economics</li>
-      <li>Macroeconomics and monetary policy</li>
-      <li>Infrastructure, energy, and economic transformation</li>
-      <li>Public finance and policy implementation</li>
-      <li>Political economy</li>
-      <li>Applied econometrics</li>
-      <li>Time-series methods</li>
-    </ul>
+    <h2 class="label">Research interests</h2>
+    <ul class="interests"><li>Macroeconomics</li><li>International finance</li><li>Monetary economics</li><li>Development economics</li><li>Economic growth</li><li>Applied econometrics</li></ul>
   </section>
 
   <section id="research">
-    <div class="label">Current research</div>
-    <h2>Anchor-Currency Volatility and Macroeconomic Transmission under a Peg</h2>
-    <p class="intro">This project, developed through an independent study with Prof. Aaron Smallwood, examines volatility transmission under Nepal’s fixed exchange-rate arrangement with India. The analysis uses econometric and time-series methods to study how external volatility relates to domestic macroeconomic outcomes.</p>
-    <p class="meta">Independent study · Econometrics · Time series · Bayesian stochastic volatility</p>
+    <h2 class="label">Current research</h2>
+    <div class="publication-list">
+      <article class="pub" id="anchor-currency">
+        <h3>Pegged but Exposed: Currency Volatility Transmission under a Fixed Exchange Rate</h3>
+        <p class="meta">Working paper · With Aaron Smallwood · 2026</p>
+        <p>Nepal pegs its currency to the Indian rupee. What happens when the rupee becomes more volatile against the U.S. dollar? In joint work with Aaron Smallwood, we find that credit rises in Nepal and falls in India after a volatility shock. Nepal’s reserves and external balance also come under pressure.</p>
+        <p>We use monthly and quarterly data, local projections, GARCH models and Bayesian stochastic volatility to trace these responses.</p>
+        <p class="meta">Presented at the North Texas Economics Conference, Texas Christian University · November 7, 2026</p>
+      </article>
+      <article class="pub" id="banks">
+        <h3>Banks and Inequality: Evidence from a Nationwide Branch Expansion Policy</h3>
+        <p class="meta">Replication and extension · 2026</p>
+        <p>I replicated and extended the study by Sedai and coauthors on bank expansion in India. Changing the units of the running variable affected bandwidth selection. After standardization, all 62 baseline models used narrower bandwidths and six estimates crossed the 5% significance threshold.</p>
+        <p>Allowing for differences across states weakened the estimated effect on consumption inequality. The estimated effect on branch expansion persisted.</p>
+        <p class="meta">Fuzzy regression discontinuity · β-convergence · State-level heterogeneity</p>
+      </article>
+    </div>
   </section>
 
   <section id="projects">
-    <div class="label">Selected projects</div>
+    <h2 class="label">Selected projects</h2>
     <div class="grid">
       <article class="card">
         <h3>GDP, Capital Stock & Economic Growth — University of Utah</h3>
-        <p>A quantitative project combining capital stock, human capital, productivity, population, and related international datasets. It used ALITE for data integration and was later extended with additional econometric and replication work.</p>
+        <p>I integrated World Bank, IMF and UNDP data in Python to compare GDP predictions from a Cobb–Douglas production model with those from tree-based models.</p>
         <p class="meta">ALITE · Econometrics · Data integration · Machine learning · Python</p>
         <a class="link" href="https://github.com/sushil-rijal/GDP_Prediction_ALITE">View repository</a>
       </article>
       <article class="card">
         <h3>Texas Electricity Generation Forecasting</h3>
-        <p>Forecasts monthly Texas electricity generation using seasonal time-series models and weather information. The project compares SARIMA, SARIMAX, and neural-network forecasts and combines SARIMA and neural-network forecasts in an equal-weight ensemble. On a six-month holdout, the ensemble achieved 1.80% MAPE.</p>
+        <p>I compared seasonal models with neural networks for monthly electricity generation in Texas. An equal-weight average of SARIMA and neural network forecasts achieved a mean absolute percentage error of 1.80% over six holdout months.</p>
         <p class="meta">R · SARIMA · SARIMAX · Neural network · Ensemble · EIA data · 1.80% MAPE</p>
         <a class="link" href="https://github.com/sushil-rijal/Texas_EIA">View repository</a>
+      </article>
+    <article class="card">
+        <h3>Life Expectancy, Development, and the Preston Curve</h3>
+        <p>I used World Development Indicators for 185 countries from 2000 to 2023 to examine how income, health systems and infrastructure relate to longevity. I also tested the relationship in high-income countries before COVID-19.</p>
+        <p class="meta">Stata · Nonlinear models · Two-way fixed effects</p>
+      </article>
+      <article class="card">
+        <h3>Public Social Spending, Governance, and Human Well-Being</h3>
+        <p>I examined how governance shapes the relationship between public spending and well-being across up to 127 countries from 2011 to 2024. The interaction between governance and health spending was negative in the two-way fixed effects model.</p>
+        <p class="meta">Panel data · Interaction effects</p>
       </article>
     </div>
   </section>
 
   <section id="publications">
-    <div class="label">Selected publications</div>
+    <h2 class="label">Publication &amp; conference paper</h2>
     <div class="publication-list">
       <article class="pub">
         <h3>Feature-informed reliability-based merging of crowdsourced labels for digital construction object detection</h3>
@@ -89,16 +105,16 @@
       <article class="pub">
         <h3>Life Cycle Costing Comparison of Diesel Bus vs Electric Bus in the Context of Nepal</h3>
         <p><strong>Sushil Rijal</strong>, Sabin Paudyal, and Sudeep Thapa.</p>
-        <p>Lifecycle-cost research on diesel and electric bus fleets in Nepal. Best Paper Award, KEC Transportation Symposium (2019).</p>
+        <p>Lifecycle-cost research on diesel and electric bus fleets in Nepal. Best Paper Award, 2nd International KEC Conference on Engineering &amp; Technology (2019).</p>
         <a class="link" href="https://www.researchgate.net/publication/375860313_Life_Cycle_Costing_Comparison_of_Diesel_Bus_vs_Electric_Bus_in_the_Context_of_Nepal">View on ResearchGate</a>
       </article>
     </div>
   </section>
 
   <section id="methods">
-    <div class="label">Methods & tools</div>
+    <h2 class="label">Methods & tools</h2>
     <div class="methods">
-      <div><h3>Econometrics</h3><p>Causal inference · Panel data · Difference-in-differences · Instrumental variables · GMM · Local projections · Nonlinear and interaction models · Diagnostics</p></div>
+      <div><h3>Econometrics</h3><p>Regression discontinuity · Panel data · Difference-in-differences · Instrumental variables · GMM · Local projections · Nonlinear and interaction models · Diagnostics</p></div>
       <div><h3>Time series</h3><p>ARIMA · SARIMA · ARIMAX · VAR · VECM · Unit roots and cointegration · Forecasting · Structural stability · Volatility models</p></div>
       <div><h3>Programming & data</h3><p>Data wrangling · Python · R · Stata · SQL · MATLAB · EViews · Excel · Tableau · Power BI</p></div>
       <div><h3>Machine learning</h3><p>Random Forest · XGBoost · Neural networks · PCA · SHAP · Feature engineering · Cross-validation</p></div>
@@ -106,24 +122,21 @@
   </section>
 
   <section id="background">
-    <div class="label">Background</div>
+    <h2 class="label">Background</h2>
     <div class="background-grid">
-      <div class="background-item">
-        <h3>Education</h3>
-        <p><strong>M.S. Economic Data Analytics</strong>, UT Arlington — GPA 4.0, expected Dec 2026.<br>M.A. Economics and M.S. Civil Engineering, Tribhuvan University — 2019.<br>B.E. Civil Engineering, Pulchowk Campus, Tribhuvan University — 2015.</p>
-      </div>
-      <div class="background-item">
-        <h3>Research & teaching</h3>
-        <p>Graduate Teaching Assistant, UT Arlington (Sep 2025–present). Research Assistant, University of Utah (Jan–Aug 2025), following a Graduate Teaching Assistant role there (Aug–Dec 2024).<br><br>Lecturer at Kantipur Engineering College (May 2019–May 2022) and Madan Bhandari College of Engineering (Jun 2022–May 2024).</p>
-      </div>
-      <div class="background-item">
-        <h3>Infrastructure experience</h3>
-        <p>Post-earthquake reconstruction with the Government of Nepal (Apr–Dec 2016) and Team Leader with UNOPS (Jan–Apr 2019). Part-time and project-based work included disaster-resilient construction training (2017–2023), training more than 1,000 engineers, sub-engineers, and masons, alongside engineering and economic-feasibility assignments.</p>
-      </div>
-      <div class="background-item">
-        <h3>Selected honors</h3>
-        <p><span class="honor">Wayne Watts Graduate Fellowship (2026)</span><span class="honor">McCrea Economics Scholarship (2025, 2026)</span><span class="honor">Beta Gamma Sigma, International Business Honor Society (2026)</span></p>
-      </div>
+      <div class="background-item"><h3>Education</h3>
+        <p><strong>M.S. Economic Data Analytics (Econometrics)</strong>, UT Arlington · GPA 3.9/4.0 · Expected May 2027</p>
+        <p>Graduate studies in engineering, University of Utah (2024–2025). M.A. Economics and M.S. Civil Engineering (2019), B.E. Civil Engineering (2015), Tribhuvan University.</p></div>
+      <div class="background-item"><h3>Additional training</h3>
+        <p><strong>MITx MicroMasters in Data, Economics, and Design of Policy</strong> · International Development · December 2026</p><p>Completed all requirements with an A in every course. Official program record pending.</p></div>
+      <div class="background-item"><h3>Research &amp; teaching</h3>
+        <p>I’m a graduate teaching assistant at UT Arlington and will assist Professor Mahmut Yasar with Econometrics II in spring 2027. I previously worked as a research assistant at the University of Utah and taught economics and research methods in Nepal.</p></div>
+      <div class="background-item"><h3>Field experience</h3>
+        <p>In Nepal, I coordinated post-earthquake reconstruction in Rasuwa, led seismic retrofitting work for UNOPS and trained more than 1,000 engineers, sub-engineers and masons in disaster-resilient construction.</p></div>
+      <div class="background-item"><h3>Selected honors</h3>
+        <p>Wayne Watts Graduate Fellowship (2026), McCrea Economics Scholarship (2025 and 2026), Omicron Delta Epsilon and Beta Gamma Sigma (2026).</p></div>
+      <div class="background-item"><h3>Service</h3>
+        <p>I founded MS/PhD Nepali Aspirants and GRE Study Nepal, two peer mentoring communities with over 92,000 members combined. I’m the incoming research officer for UT Arlington’s NABE chapter (January 2027).</p></div>
     </div>
   </section>
 </main>
